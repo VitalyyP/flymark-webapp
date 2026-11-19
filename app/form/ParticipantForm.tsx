@@ -657,104 +657,8 @@ export function ParticipantForm({
               </div>
             </div>
 
-            <div className="w-full flex flex-col gap-6">
-              <h2 className="font-black text-center text-2xl text-zinc-600">
-                📸 Що далі?
-              </h2>
-
-              <div className="flex flex-col gap-5 px-2">
-                <div className="flex gap-4">
-                  <div className="flex flex-col items-center">
-                    <div className="w-6 h-6 rounded-full bg-green-100 text-[#00a63e] flex items-center justify-center text-xs font-bold">
-                      1
-                    </div>
-                  </div>
-                  <p className="text-[14px] text-zinc-600 leading-relaxed">
-                    Після натискання кнопки{" "}
-                    <button
-                      onClick={() =>
-                        window.scrollTo({
-                          top: document.body.scrollHeight,
-                          behavior: "smooth",
-                        })
-                      }
-                      className="font-bold text-[#00a63e] hover:underline decoration-dashed underline-offset-4 cursor-pointer"
-                    >
-                      «Відправити замовлення»
-                    </button>{" "}
-                    ми опрацьовуємо дані та передаємо їх фотографу.
-                  </p>
-                </div>
-
-                <div className="flex gap-4">
-                  <div className="flex flex-col items-center">
-                    <div className="w-6 h-6 rounded-full bg-green-100 text-[#00a63e] flex items-center justify-center text-xs font-bold">
-                      2
-                    </div>
-                  </div>
-                  <p className="text-[14px] text-zinc-600 leading-relaxed">
-                    <b>Вибір фото:</b> протягом <strong>3–7 днів</strong> на
-                    вказаний вами номер у Viber/Telegram ми надішлемо зразки
-                    фото для вибору.
-                  </p>
-                </div>
-
-                <div className="flex gap-4">
-                  <div className="flex flex-col items-center">
-                    <div className="w-6 h-6 rounded-full bg-green-100 text-[#00a63e] flex items-center justify-center text-xs font-bold">
-                      3
-                    </div>
-                  </div>
-                  <p className="text-[14px] text-zinc-600 leading-relaxed">
-                    <b>Отримання:</b> після оплати на карту ви отримаєте
-                    посилання на «хмару» з оригіналами фото у високій якості.
-                  </p>
-                </div>
-
-                <div className="mt-2 p-5 rounded-3xl bg-white border border-zinc-100 shadow-sm">
-                  <h4 className="text-[13px] font-bold text-zinc-800 uppercase tracking-wide mb-3 flex items-center gap-2 justify-center">
-                    <span>💰</span>
-                    Вартість
-                  </h4>
-                  <ul className="space-y-2">
-                    <li className="flex justify-between text-[14px]">
-                      <span className="font-bold text-zinc-800">1–3 фото</span>
-                      <span className="text-zinc-800">100 грн/шт</span>
-                    </li>
-                    <li className="flex justify-between text-[14px] border-t pt-2 border-zinc-100">
-                      <span className="font-bold text-zinc-800">4+ фото</span>
-                      <span className="text-zinc-800">90 грн/шт</span>
-                    </li>
-                    <li className="flex justify-between text-[14px] border-t pt-2 border-zinc-100">
-                      <span className="font-bold text-zinc-800">Усі фото</span>
-                      <span className="text-zinc-800">700–1100 грн</span>
-                    </li>
-                  </ul>
-
-                  <div className="mt-4 pt-4 border-t border-dashed border-zinc-200">
-                    <div className="flex gap-2">
-                      <span className="text-[#00a63e] font-bold text-lg leading-none">
-                        *
-                      </span>
-
-                      <p className="text-[13px] leading-relaxed text-zinc-600">
-                        <span className="text-[#00a63e] font-bold text-[11px] uppercase tracking-wider mr-1">
-                          Опція &quot;PREMIUM&quot;
-                        </span>
-                        – отримайте всі фото вже завтра!
-                        <span className="text-zinc-500 italic block mt-1 text-[12px]">
-                          (За особистою домовленістю з фотографом або асистентом
-                          у день турніру)
-                        </span>
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
             <div
-              className="w-full flex flex-col gap-3 mt-6"
+              className="w-full flex flex-col gap-3"
               onClickCapture={!canSubmit ? scrollToError : undefined}
             >
               <button
@@ -799,6 +703,112 @@ export function ParticipantForm({
                   </span>
                 </div>
               )}
+            </div>
+
+            <div className="w-full flex flex-col gap-6">
+              <h2 className="font-black text-center text-2xl text-zinc-600">
+                📸 Що далі?
+              </h2>
+
+              <div className="flex flex-col gap-5 px-2">
+                <div className="flex gap-4">
+                  <div className="flex flex-col items-center">
+                    <div className="w-6 h-6 rounded-full bg-green-100 text-[#00a63e] flex items-center justify-center text-xs font-bold">
+                      1
+                    </div>
+                  </div>
+                  <p className="text-[14px] text-zinc-600 leading-relaxed">
+                    Після натискання кнопки{" "}
+                    <button
+                      onClick={() =>
+                        window.scrollTo({
+                          top: document.body.scrollHeight,
+                          behavior: "smooth",
+                        })
+                      }
+                      className="font-bold text-[#00a63e] hover:underline decoration-dashed underline-offset-4 cursor-pointer"
+                    >
+                      «Відправити замовлення»
+                    </button>
+                    {" – "}
+                    дані одразу отримає фотограф.
+                  </p>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="flex flex-col items-center">
+                    <div className="w-6 h-6 rounded-full bg-green-100 text-[#00a63e] flex items-center justify-center text-xs font-bold">
+                      2
+                    </div>
+                  </div>
+                  <p className="text-[14px] text-zinc-600 leading-relaxed">
+                    <b>Вибір фото (без передплати):</b> протягом{" "}
+                    <strong>3–7 днів</strong> ми надішлемо зразки для вибору у
+                    Viber.
+                  </p>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="flex flex-col items-center">
+                    <div className="w-6 h-6 rounded-full bg-green-100 text-[#00a63e] flex items-center justify-center text-xs font-bold">
+                      3
+                    </div>
+                  </div>
+                  <p className="text-[14px] text-zinc-600 leading-relaxed">
+                    <b>Отримання фото:</b> після оплати на картку ви отримаєте
+                    посилання на хмарне сховище з оригіналами світлин у високій
+                    якості.
+                  </p>
+                </div>
+
+                <div className="mt-2 p-5 rounded-3xl bg-white border border-zinc-100 shadow-sm">
+                  <h4 className="text-[13px] font-bold text-zinc-800 uppercase tracking-wide mb-3 flex items-center gap-2 justify-center">
+                    <span>💰</span>
+                    Вартість
+                  </h4>
+                  <ul className="space-y-2">
+                    <li className="flex justify-between text-[14px]">
+                      <span className="font-bold text-zinc-800">1–4 фото</span>
+                      <span className="text-zinc-800">100 грн/шт.</span>
+                    </li>
+                    <li className="flex justify-between text-[14px] border-t pt-2 border-zinc-100">
+                      <span className="font-bold text-zinc-800">5+ фото</span>
+                      <span className="text-zinc-800">90 грн/шт.</span>
+                    </li>
+                    <li className="flex justify-between text-[14px] border-t pt-2 border-zinc-100">
+                      <span className="font-bold text-zinc-800">
+                        Всі фото одного номеру участі
+                      </span>
+                      <span className="text-zinc-800">700 - 1200 грн</span>
+                    </li>
+                  </ul>
+
+                  <div className="mt-4 pt-4 border-t border-dashed border-zinc-200">
+                    <div className="flex gap-2">
+                      <span className="text-[#00a63e] font-bold text-lg leading-none">
+                        *
+                      </span>
+
+                      <div className="text-[13px] leading-relaxed text-zinc-600">
+                        <span className="text-[#00a63e] font-bold text-[11px] uppercase tracking-wider mr-1">
+                          Опція «ПРЕМІУМ»
+                        </span>
+                        <span className="font-bold text-zinc-800">
+                          (світлини вже завтра):
+                        </span>
+                        <ul className="list-disc text-zinc-500 mt-1">
+                          <li>отримайте всі фото наступного дня після події</li>
+                          <li>
+                            зйомка узгоджується особисто з фотографом або
+                            асистентом після відправки замовлення
+                          </li>
+                          <li>100% передплата в день події</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </>
         )}
