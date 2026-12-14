@@ -9,6 +9,7 @@ import {
   ClipboardList,
   RefreshCw,
   Instagram,
+  Link2,
 } from "lucide-react";
 
 import FallbackImage from "@/components/FallbackImage";
@@ -155,7 +156,25 @@ export default function HomePage() {
               <span style={{ color: BRAND_GREEN }}>«Афото»</span> репортажна
               фотозйомка виступів спортсменів на танцювальному майданчику.
             </h1>
-            <p className="text-sm md:text-base font-medium text-zinc-500">
+
+            <div className="flex justify-center mb-4">
+              <a
+                href="https://at-aphoto2010.lastivca.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-zinc-100 shadow-sm hover:shadow-md transition-shadow group"
+              >
+                <Link2
+                  size={16}
+                  className="text-zinc-400 group-hover:text-blue-600 transition-colors -rotate-45"
+                />
+                <span className="text-sm font-semibold text-zinc-500 group-hover:text-zinc-800">
+                  Звіти від Олексія
+                </span>
+              </a>
+            </div>
+
+            <p className="text-sm md:text-base font-medium text-[#00a63e]">
               Для запису на фото оберіть турнір:
             </p>
             <div className="flex justify-center mt-6">
